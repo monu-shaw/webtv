@@ -1,0 +1,7 @@
+.env
+/platform-tools/
+/platform-tools-*.zip
+/app/.tools/
+/app/.gradle/
+/app/**/build/
+/app/local.properties

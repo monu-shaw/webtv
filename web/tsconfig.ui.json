@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2023","module":"ESNext","moduleResolution":"Bundler","strict":true,"noUncheckedIndexedAccess":true,"exactOptionalPropertyTypes":true,"noImplicitOverride":true,"isolatedModules":true,"skipLibCheck":true,"noEmit":true,"lib":["ES2023","DOM"]},"include":["ui/**/*.ts","src/types.ts"]}

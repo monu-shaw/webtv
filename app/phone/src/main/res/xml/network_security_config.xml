@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- User-selected private IPv4 hosts cannot be enumerated in domain-config.
+         ServerAddress rejects public hosts; every HTTP client disables redirects.
+         This permission exists solely for the existing trusted-LAN HTTP server. -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors><certificates src="system" /></trust-anchors>
+    </base-config>
+</network-security-config>

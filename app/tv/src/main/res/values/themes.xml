@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.WebTV" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#101311</item>
+        <item name="android:colorAccent">#B6E885</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

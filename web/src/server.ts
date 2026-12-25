@@ -1,0 +1,11 @@
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { networkInterfaces } from 'node:os';
+import { createApp } from './app.js';
+const base = fileURLToPath(new URL('../../',import.meta.url));
+const port = Number(process.env.PORT || 3000);
+const app = await createApp({ data: path.resolve(process.env.DATA_DIR || path.join(base,'data')), ui: path.join(base,'dist/web'), logger: true });
+await app.listen({ port, host: process.env.HOST || '0.0.0.0' });
+console.log(`WebTV: http://localhost:${port}`);
+for (const entries of Object.values(networkInterfaces())) for (const entry of entries ?? []) if (entry.family === 'IPv4' && !entry.internal) console.log(`On your network: http://${entry.address}:${port}`);
+for (const signal of ['SIGINT','SIGTERM']) process.on(signal, () => { void app.close().then(() => process.exit(0)); });
